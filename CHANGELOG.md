@@ -4,6 +4,14 @@ Silar follows [Semantic Versioning](https://semver.org/): MAJOR for changes
 that break how people use Silar or the `convert()` API, MINOR for new
 features and formats, PATCH for fixes. Newest first.
 
+## 1.10.1 (2026-12-06)
+
+- Footer: the signature shared by Prompt Agency's free tools, "Silar är ett
+  gratisverktyg från Prompt Agency." and a link to more free tools, both with
+  UTM tags and opening in a new tab.
+- The GitHub links in the footer and in Så fungerar Silar open in a new tab,
+  so following one no longer loses the result.
+
 ## 1.10.0 (2026-11-22)
 
 - Writer (.odt): headings, paragraphs, nested lists and tables, read from
