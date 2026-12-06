@@ -51,6 +51,7 @@ docs/decisions/
 
 ## Conventions
 - UI text in Swedish, natural idiom, sentence case. Code, comments, commits in English
+- The start of the footer is the signature shared by all of Prompt Agency's free tools, specified in the promptagency-se repo, `PLAN.md` item 13. Change it there first, then in every tool
 - The `src/convert/` module must not import anything from `src/ui/` or touch the DOM beyond what a parser strictly needs. It should be possible to lift the folder out as a package one day, but no packaging work is done now
 - Public API is one function:
   ```ts
