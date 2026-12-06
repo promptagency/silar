@@ -52,7 +52,7 @@ const FAQ: [string, ReactNode][] = [
   [
     "Vad kostar det?",
     <>
-      Inget. Silar är gratis och öppen källkod. Koden finns på <a href="https://github.com/promptagency/silar">GitHub</a>.
+      Inget. Silar är gratis och öppen källkod. Koden finns på <a href="https://github.com/promptagency/silar" target="_blank" rel="noopener">GitHub<span className="visually-hidden"> (öppnas i ny flik)</span></a>.
     </>,
   ],
   [
